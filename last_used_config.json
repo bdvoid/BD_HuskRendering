@@ -1,0 +1,14 @@
+{
+  "path": "E:/PROJECTS/WORKS/Void_Commercial/Dstrict_FloralSculptures/geo/Export_Scene.usd",
+  "frame_start": 1200,
+  "frame_end": 1200,
+  "purpose": "geometry,render",
+  "complexity": "veryhigh",
+  "resscale": "",
+  "pixelsamples": 0,
+  "opath": "",
+  "snapshot": 300,
+  "verbose_level": "1aet",
+  "extra_args": "",
+  "disable_embree": true
+}
