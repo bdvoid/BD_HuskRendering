@@ -78,18 +78,6 @@ The script attempts to resolve `husk.exe` before launching a render. If the UI r
 - Add the Houdini `bin` directory to your Windows `PATH`
 - Update the preferred `husk.exe` path inside the script if your Houdini version or install location differs
 
-## Sharing The Project
-
-If you publish this project to GitHub, keep in mind that `last_used_config.json` is a local user-state file. Depending on how you want to distribute the project, you may prefer to exclude it from version control with a `.gitignore` entry.
-
-A minimal `.gitignore` could look like this:
-
-```gitignore
-__pycache__/
-*.pyc
-last_used_config.json
-```
-
 ## Limitations
 
 - The current implementation is Windows-focused because the included launchers are `.cmd` and `.vbs` files.
